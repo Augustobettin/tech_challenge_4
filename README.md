@@ -18,10 +18,10 @@ O modelo foi avaliado no conjunto de teste utilizando dados que ele nunca viu du
 
 | Métrica | Valor | Interpretação |
 | :--- | :--- | :--- |
-| **MAE** | R$ 0,00 | Erro médio absoluto em Reais |
-| **RMSE** | R$ 0,00 | Raiz do erro quadrático (penaliza erros grandes) |
-| **MAPE** | 0,00% | Erro percentual médio em relação ao preço real |
-| **R² Score**| 0,0000 | Coeficiente de determinação (Aderência do modelo) |
+| **MAE** | R$ 0,84 | Erro médio absoluto em Reais |
+| **RMSE** | R$ 1,13 | Raiz do erro quadrático (penaliza erros grandes) |
+| **MAPE** | 2,58% | Erro percentual médio em relação ao preço real |
+| **R² Score**| 0,9423 | Coeficiente de determinação (Aderência do modelo) |
 
 ---
 
@@ -30,13 +30,13 @@ O modelo foi avaliado no conjunto de teste utilizando dados que ele nunca viu du
 ### Curva de Viés e Variância
 Este gráfico demonstra o histórico de treinamento. A linha vertical marca o **melhor epoch** selecionado, onde o erro de validação foi o menor possível antes de começar a divergir (overfitting).
 
-![Curva de Aprendizado](caminho_da_sua_imagem_vies_variancia.png)
+![Curva de Aprendizado](docs\vies_var.png)
 *Legenda: Comparação entre Loss de Treino e Validação.*
 
 ### Real vs. Predito
 O gráfico abaixo mostra o quão próximo as predições do modelo chegaram dos preços reais de fechamento da PETR4 no período de teste.
 
-![Gráfico Real vs Predito](caminho_da_sua_imagem_real_predito.png)
+![Gráfico Real vs Predito](docs/real_pred.png)
 *Legenda: A linha destacada representa o fechamento real e a linha pontilhada a predição da LSTM.*
 
 ---
