@@ -1,0 +1,15 @@
+# Manipulação de Dados e Finanças
+pandas
+numpy
+yfinance
+scikit-learn
+matplotlib
+seaborn
+
+# Deep Learning
+tensorflow
+
+# API e Deploy
+fastapi
+uvicorn
+python-multipart
